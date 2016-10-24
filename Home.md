@@ -5,6 +5,7 @@ This wiki is currently in its infancy, and as such will contain very few pages, 
 
 ## Quick Links
 [Screenshots and Video](http://jaredwhitney.net/programming.html)
+<br>
 [Code (GitHub)](https://github.com/jaredwhitney/os3)
 
 ### Questions/Suggestions?
